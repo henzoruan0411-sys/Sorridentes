@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sorridentes - Clínica Odontológica</title>
+  <meta name="description" content="Sorridentes - Clínica odontológica especializada em estética, implantes, ortodontia e atendimento familiar.">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:#222}
+    a{color:inherit;text-decoration:none}
+
+    header{background:linear-gradient(90deg,#1eaabf 0%,#2ec4b6 100%);color:white;padding:18px 24px}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand .logo{width:54px;height:54px;border-radius:12px;background:white;color:#1eaabf;display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav ul{display:flex;gap:14px;list-style:none}
+    nav a{color:white;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:36px 0}
+    .hero h1{font-size:36px;margin-bottom:12px}
+    .hero p{line-height:1.5;color:#f0f9f9}
+    .cta{margin-top:18px}
+    .btn{background:#063b3b;color:white;padding:12px 18px;border-radius:10px;font-weight:700;display:inline-block}
+
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(3,10,18,0.06)}
+    .card h3{margin-bottom:8px}
+    .card p{color:#444}
+
+    .section{padding:48px 0}
+    .about{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+    .team{display:flex;flex-wrap:wrap;gap:16px}
+    .member{background:white;padding:12px;border-radius:10px;min-width:160px;text-align:center}
+    .member img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    form{background:white;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(3,10,18,0.06)}
+    label{display:block;font-weight:600;margin-bottom:6px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef0;margin-bottom:12px}
+    .smallcard{background:#f8ffff;padding:12px;border-radius:10px}
+
+    footer{background:#042b2b;color:#bfecea;padding:24px}
+
+    @media (max-width:900px){
+      .hero,.about{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <div style="font-weight:800;">Sorridentes</div>
+          <div style="font-size:12px;opacity:.9">Clínica Odontológica</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#equipe">Equipe</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Seu sorriso mais saudável e confiante.</h1>
+        <p>Na Sorridentes oferecemos tratamentos completos: estética dental, implantes, ortodontia, clareamento e atendimento para toda a família — com equipamentos modernos e equipe especializada.</p>
+        <div class="cta">
+          <a class="btn" href="#contato">Agende sua avaliação</a>
+        </div>
+
+        <div class="cards" style="margin-top:18px">
+          <div class="card">
+            <h3>Implantes</h3>
+            <p>Recupere função e estética com próteses e implantes de alta qualidade.</p>
+          </div>
+          <div class="card">
+            <h3>Ortodontia</h3>
+            <p>Aparelhos tradicionais e alinhadores para sorrisos alinhados.</p>
+          </div>
+          <div class="card">
+            <h3>Clareamento</h3>
+            <p>Procedimentos seguros para um sorriso mais branco e natural.</p>
+          </div>
+          <div class="card">
+            <h3>Atendimento Familiar</h3>
+            <p>Consultas para crianças, adultos e idosos com carinho e segurança.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="smallcard">
+        <h3>Informações rápidas</h3>
+        <p><strong>Endereço:</strong> Rua Ricardo Lemos, 85 - Centro, Morretes - PR</p>
+        <p><strong>Telefone:</strong> (41) 98482-8774</p>
+        <p><strong>Horário:</strong> Seg–Sex 9:00-12:00 / 13:00-19:00</p>
+        <div style="margin-top:10px">
+          <a class="btn" href="#contato">Agendar online</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="sobre" class="section about">
+      <div>
+        <h2>Sobre a Sorridentes</h2>
+        <p style="margin-top:12px;line-height:1.6">Fundada para trazer atendimento humano e resultados odontológicos de excelência. Nossa clínica prioriza diagnóstico preciso, planos de tratamento personalizados e tecnologia para conforto do paciente.</p>
+        <ul style="margin-top:12px;list-style:disc;padding-left:18px">
+          <li>Atendimento com profissionais especializados</li>
+          <li>Ambiente acolhedor e normas rígidas de higiene</li>
+          <li>Formas de pagamento e parcelamento</li>
+        </ul>
+      </div>
+      <div>
+        <div style="background:#fff;border-radius:12px;padding:12px;box-shadow:0 6px 18px rgba(3,10,18,0.06);text-align:center">
+          <img src="https://via.placeholder.com/380x240.png?text=Sorridentes" alt="Foto da clínica Sorridentes" style="width:100%;border-radius:8px" />
+        </div>
+      </div>
+    </section>
+
+    <section id="equipe" class="section">
+      <h2>Equipe</h2>
+      <p style="margin-top:8px">Profissionais com formação e experiência para cuidar do seu sorriso.</p>
+      <div class="team" style="margin-top:12px">
+        <div class="member">
+          <img src="https://via.placeholder.com/300x200.png?text=Dr.+Luis" alt="Dr. Luis Eduardo Bertoli" />
+          <strong>Dr. Luis Eduardo Bertoli</strong>
+          <div style="font-size:13px">Clínico Geral, Ortodontia, Implantes</div>
+        </div>
+        <div class="member">
+          <img src="https://via.placeholder.com/300x200.png?text=Dr.+Henrique" alt="Dr. Luis Henrique Bertoli" />
+          <strong>Dr. Luis Henrique Bertoli</strong>
+          <div style="font-size:13px">Clínico Geral, OdontoPediatria</div>
+        </div>
+        <div class="member">
+          <img src="https://via.placeholder.com/300x200.png?text=Kelvin" alt="Kelvin Bertoli" />
+          <strong>Kelvin Bertoli</strong>
+          <div style="font-size:13px">Administração, Marketing</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section">
+      <h2>Serviços</h2>
+      <div class="cards" style="margin-top:12px">
+        <div class="card">
+          <h3>Avaliação e Planejamento</h3>
+          <p>Exames e plano de tratamento detalhado.</p>
+        </div>
+        <div class="card">
+          <h3>Próteses e Implantes</h3>
+          <p>Soluções para perda dentária com estética e durabilidade.</p>
+        </div>
+        <div class="card">
+          <h3>Harmonização Facial</h3>
+          <p>Procedimentos complementares com segurança e experiência.</p>
+        </div>
+        <div class="card">
+          <h3>Emergência Odontológica</h3>
+          <p>Atendimento rápido para dor e traumas dentários.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <h2>Contato & Agendamento</h2>
+      <div class="contact-grid" style="margin-top:12px">
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" required />
+
+          <label for="telefone">Telefone</label>
+          <input id="telefone" name="telefone" placeholder="(00) 9 9999-9999" required />
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" />
+
+          <label for="servico">Serviço de interesse</label>
+          <select id="servico" name="servico">
+            <option>Avaliação</option>
+            <option>Implante</option>
+            <option>Ortodontia</option>
+            <option>Clareamento</option>
+            <option>Urgência</option>
+          </select>
+
+          <label for="mensagem">Mensagem / Observações</label>
+          <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+          <button type="submit" class="btn" style="margin-top:6px">Enviar pelo WhatsApp</button>
+        </form>
+
+        <div>
+          <div class="smallcard">
+            <h3>Localização</h3>
+            <p>Rua Ricardo Lemos, 85 — Centro, Morretes - PR</p>
+            <p>Horário: Seg–Sex 9:00-12:00 / 13:00-19:00</p>
+            <p>Telefone: (41) 98482-8774</p>
+            <div style="margin-top:12px">
+              <!-- Google Maps Embed -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.139514271052!2d-48.83452018498817!3d-25.48019437775727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dc8772fdfe2425%3A0x16ca5423634a8c8d!2sR.%20Ricardo%20Lemos%2C%2085%20-%20Centro%2C%20Morretes%20-%20PR%2C%2083350-000!5e0!3m2!1spt-BR!2sbr!4v1695833139256!5m2!1spt-BR!2sbr"
+                width="100%" height="250" style="border:0; border-radius:8px;"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <div style="margin-top:16px" class="smallcard">
+            <h3>Formas de pagamento</h3>
+            <p>Cartão, Pix, Parcelamento (consulte condições)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+      <div>
+        <strong>Sorridentes</strong>
+        <div style="font-size:13px;margin-top:6px">© <span id="year"></span> Todos os direitos reservados</div>
+      </div>
+      <div style="font-size:14px">Contato: (41) 98482-8774 • <a href="mailto:contato@sorridentes.com">contato@sorridentes.com</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const nome = document.getElementById('nome').value;
+      const telefone = document.getElementById('telefone').value;
+      const email = document.getElementById('email').value;
+      const servico = document.getElementById('servico').value;
+      const mensagem = document.getElementById('mensagem').value;
+
+      const texto = `Olá, meu nome é ${nome}. Telefone: ${telefone}. 
+Email: ${email || 'não informado'}. 
+Tenho interesse em: ${servico}. 
+Observações: ${mensagem}`;
+
+      const numero = "5541984828774"; // 55 = Brasil, 41 = DDD
+      window.open(`https://wa.me/${numero}?text=${encodeURIComponent(texto)}`, "_blank");
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
